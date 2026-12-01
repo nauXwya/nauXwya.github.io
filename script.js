@@ -7,6 +7,15 @@
     yearEl.textContent = new Date().getFullYear();
   }
 
+  const avatarEl = document.querySelector('.avatar');
+  if (avatarEl) {
+    avatarEl.addEventListener('error', function () {
+      if (avatarEl.dataset.fallbackApplied) return;
+      avatarEl.dataset.fallbackApplied = 'true';
+      avatarEl.src = 'https://github.com/nauXwya.png';
+    });
+  }
+
   function setTheme(theme) {
     root.setAttribute('data-theme', theme);
     try {
