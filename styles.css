@@ -97,6 +97,37 @@ body {
   margin-bottom: 4.5rem;
 }
 
+.topbar-between {
+  justify-content: space-between;
+}
+
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-family: var(--font-mono);
+  font-size: 0.86rem;
+  color: var(--text-muted);
+  text-decoration: none;
+  padding: 0.45rem 0.75rem;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  transition: border-color 180ms ease, color 180ms ease, background-color 180ms ease;
+}
+
+.back-link:hover {
+  border-color: var(--border-hover);
+  color: var(--text);
+  background: var(--surface-hover);
+}
+
+.back-link:focus-visible,
+.extra-link:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
 .theme-toggle {
   display: inline-flex;
   align-items: center;
@@ -262,6 +293,43 @@ h1 {
 
 .link-card:hover .link-arrow {
   transform: translate(3px, -3px);
+  color: var(--accent);
+}
+
+.extra-links {
+  display: flex;
+  align-items: center;
+  margin-bottom: 1.25rem;
+}
+
+.extra-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.55rem 0.95rem;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text-muted);
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: border-color 180ms ease, color 180ms ease, background-color 180ms ease, transform 180ms ease;
+}
+
+.extra-link:hover {
+  border-color: var(--border-hover);
+  background: var(--surface-hover);
+  color: var(--text);
+}
+
+.extra-arrow {
+  color: var(--text-subtle);
+  transition: transform 180ms ease, color 180ms ease;
+}
+
+.extra-link:hover .extra-arrow {
+  transform: translateX(3px);
   color: var(--accent);
 }
 

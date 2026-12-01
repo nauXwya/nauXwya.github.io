@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stuff — nauXwya</title>
+  <meta name="description" content="Competitive programming solutions and Fortnite Tracker for nauXwya." />
+  <meta property="og:title" content="Stuff — nauXwya" />
+  <meta property="og:description" content="Competitive programming solutions and Fortnite Tracker for nauXwya." />
+  <meta property="og:type" content="website" />
+  <link
+    rel="icon"
+    href="https://unavatar.io/x/nauXwyd?fallback=https://github.com/nauXwya.png"
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css?v=3" />
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('theme');
+        if (saved === 'light' || saved === 'dark') {
+          document.documentElement.setAttribute('data-theme', saved);
+        } else if (window.matchMedia('(prefers-color-scheme: light)').matches) {
+          document.documentElement.setAttribute('data-theme', 'light');
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <div class="bg-glow" aria-hidden="true"></div>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <div class="page">
+    <header class="topbar topbar-between">
+      <a class="back-link" href="index.html">
+        <span aria-hidden="true">←</span>
+        <span>Back</span>
+      </a>
+      <button
+        id="theme-toggle"
+        class="theme-toggle"
+        type="button"
+        aria-label="Toggle color theme"
+        title="Toggle theme (T)"
+      >
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="4"></circle>
+          <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+        </svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+        </svg>
+      </button>
+    </header>
+
+    <main class="content">
+      <section class="hero" aria-labelledby="hero-title">
+        <h1 id="hero-title"><span class="accent">Stuff</span></h1>
+      </section>
+
+      <section class="links" aria-label="Stuff links">
+        <a
+          class="link-card"
+          href="https://github.com/nauXwya/Competitive-Programming-Solutions"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <div class="link-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="16 18 22 12 16 6"></polyline>
+              <polyline points="8 6 2 12 8 18"></polyline>
+            </svg>
+          </div>
+          <div class="link-body">
+            <div class="link-heading">
+              <span class="link-title">Competitive Programming</span>
+              <span class="link-handle">GitHub</span>
+            </div>
+            <p class="link-desc">Competitive programming solutions and practice.</p>
+          </div>
+          <span class="link-arrow" aria-hidden="true">↗</span>
+        </a>
+
+        <a
+          class="link-card"
+          href="https://fortnitetracker.com/fortnite/profile/epic/er%20blackbow/epic-events/overview"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <div class="link-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"></path>
+              <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"></path>
+              <path d="M4 22h16"></path>
+              <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"></path>
+              <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"></path>
+              <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"></path>
+            </svg>
+          </div>
+          <div class="link-body">
+            <div class="link-heading">
+              <span class="link-title">Fortnite Tracker</span>
+              <span class="link-handle">er blackbow</span>
+            </div>
+            <p class="link-desc">Epic events and tournament overview.</p>
+          </div>
+          <span class="link-arrow" aria-hidden="true">↗</span>
+        </a>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>© <span id="year"></span> nauXwya</span>
+      <span class="footer-hint">Press <kbd>T</kbd> to switch theme</span>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
